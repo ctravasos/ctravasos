@@ -8,6 +8,7 @@ baseball and soccer, using R, Python and Tableau.
 | Site | URL |
 |---|---|
 | NBA Sub Patterns | [ctravasos.github.io/nba-rotations](https://ctravasos.github.io/nba-rotations/) |
+| NBA & WNBA Shot Mix | [ctravasos.github.io/nba-shot-mix](https://ctravasos.github.io/nba-shot-mix/) |
 | NFL Run/Pass Tendencies | [ctravasos.github.io/nfl-run-pass](https://ctravasos.github.io/nfl-run-pass/) |
 
 ## Featured
@@ -15,6 +16,11 @@ baseball and soccer, using R, Python and Tableau.
 **[NBA Sub Patterns](https://github.com/ctravasos/nba-rotations)** · [live site](https://ctravasos.github.io/nba-rotations/)
 When every NBA player checks in and out, by quarter, TV timeout and phase, for every team over six
 seasons. Python pipeline over ESPN play-by-play, static site rebuilt daily by GitHub Actions.
+
+**[NBA & WNBA Shot Mix](https://github.com/ctravasos/nba-shot-mix)** · [live site](https://ctravasos.github.io/nba-shot-mix/)
+Every NBA and WNBA team's split of 2s and 3s, and how each player moves it: the team's mix with them on the
+floor vs off, any combination of up to five players, and tonight's matchups without injured players. Lineups
+rebuilt from ESPN play-by-play for five seasons, rebuilt daily by GitHub Actions.
 
 **[NFL Run/Pass Tendencies](https://github.com/ctravasos/nfl-run-pass)** · [live site](https://ctravasos.github.io/nfl-run-pass/)
 How often any offense runs or passes, against how opponents attack any defense, by down, distance, field
@@ -35,6 +41,7 @@ departments, with Shiny dashboards for exploring it.
 | Project | Summary | Tools |
 |---|---|---|
 | [NBA Sub Patterns](https://github.com/ctravasos/nba-rotations) | Substitution patterns at each TV timeout for every team and player | Python, GitHub Actions |
+| [NBA & WNBA Shot Mix](https://github.com/ctravasos/nba-shot-mix) | Team 2s vs 3s split and each player's on/off impact, with a lineup combination tool | Python, GitHub Actions |
 | [NBA Roster Building](https://github.com/ctravasos/NBA-Roster-Building) | Simulated expansion draft: ranks unprotected players on per-minute efficiency against playoff-team benchmarks | R, Tableau |
 | [NBA Home Court Advantage](https://github.com/ctravasos/NBA-homecourt-advantage) | Do pricier tickets weaken home court advantage? 2011–2024 attendance, gate receipts and results | R |
 | [Single-Player Stat Predictions](https://github.com/ctravasos/NBA-Single-Player-Stat-Predictions) | How one player's box score line moves his team's chance of winning | R |
