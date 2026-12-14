@@ -8,7 +8,7 @@ baseball and soccer, using R, Python and Tableau.
 | Site | URL |
 |---|---|
 | NBA Sub Patterns | [ctravasos.github.io/nba-rotations](https://ctravasos.github.io/nba-rotations/) |
-| NBA & WNBA Shot Mix | [ctravasos.github.io/nba-shot-mix](https://ctravasos.github.io/nba-shot-mix/) |
+| NBA Shot Mix | [ctravasos.github.io/nba-shot-mix](https://ctravasos.github.io/nba-shot-mix/) |
 | NFL Run/Pass Tendencies | [ctravasos.github.io/nfl-run-pass](https://ctravasos.github.io/nfl-run-pass/) |
 
 ## Featured
